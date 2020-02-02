@@ -1,2 +1,2 @@
-* General Instructions
+* [General Instructions](Manual)
 * FAQ
