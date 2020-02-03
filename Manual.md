@@ -158,6 +158,21 @@ For example the option for the *set* command can be displayed by:
 
 
 ## <a id="usage"></a>Usage
+As mentioned above, in the early releases the interaction with the secret wallet is via the command line interface. A typical user would add secrets, retrieve secrets and look at list of secrets in the remote wallet. 
+Let's consider a realistic example: the energy provider *Smart Energy Ltd* provides both gas and electricty to our customer. It provides a single access to our customer via their web portal, to manage both the gas and electricity accounts. It requires normal access via login and password, and gives customer support through a telephone hot-line. In summary:
+
+|  |  |
+| ---- | ---- |
+| user id | joe@email.com |
+| password | xy67Gh!8 |
+| gas account | G15003798 |
+| electricity account | E15003799 |
+| hotline | 0800 123456 |
+
+In summary there is one login and one password to store and some extra info. We decide to use a domain name *energy* and an access smart_energy.
+
+We start introducing some data, like user id and password by:
+    secret_wallet set -d energy -a 'smart energy' -u 'joe@email.com' -p 'xy67Gh!8'
 
 ## <a id="session"></a>The secret-wallet session
 
