@@ -30,6 +30,7 @@ Data can be encrypted on a hard drive, but the disk can fail, the phone can be s
 *  [work in progress](#work)
 *  [help needed](#help)
 *  [FAQ](#faq)
+*  [Release Notes](Release+Notes)
 
 ## <a id="motivations"></a>Motivations
 
