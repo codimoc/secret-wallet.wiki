@@ -25,7 +25,7 @@ Data can be encrypted on a hard drive, but the disk can fail, the phone can be s
 *  [syntax](#syntax)
 *  [usage](#usage)
 *  [the secret wallet session](#session)
-*  [manual customization](#customization)
+*  [customization of parameters](#customization)
 *  [reconfiguration](#reconfiguration)
 *  [work in progress](#work)
 *  [help needed](#help)
@@ -240,7 +240,15 @@ The first process keeps the memorable password alive for a short period of time,
 The second process has a **lifetime** of 10 minutes, which is also manually customizable with a different value. This process' task is to kill the first process when the lifetime has expired. At the end, both processes are terminated, only to be restarted at the next password request.
 
 
-## <a id="customization"></a>Manual customization of parameters
+## <a id="customization"></a>Customization of parameters
+The application's custom parameters, like the device key, the aws profile name and the table name, are serialized in the json file located with path *<home>/.secretwallet/secretwallet.json*, where *<home>* is the path to the home directory.
+Most of these parameters are set once and for all when configuring the system the [first time](#configuration).
+However this file can also be used to store custom parameters that modify the behavior of the application. In particular the time-out and the lifetime of the session for the memorable password can be changed and persisted in this file. This can be done using the **conf** command with the option *-to* (time-ot) and *-lf* (lifetime) as below:
+
+        secret_wallet conf -to 30 -lf 120
+
+where the values are in seconds, *i.e.* timeout of 30 seconds and a lifetime of 2 minutes.
+ 
 The current version of **secret wallet** does not have a command to reconfigure the default parameters, like the session timeout and lifetime, or the policy for the password strength. This will come in the next releases. In the meantime, two of these parameters can be set manually by adding a couple of entries in the configuration file *<home>/.secretwallet/secretwallet.json*. For example, assuming that the current file looks like this:
 
     {"key": "xyxyyxyxyxxyyxyxxyyy123",
