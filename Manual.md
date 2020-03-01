@@ -243,26 +243,12 @@ The second process has a **lifetime** of 10 minutes, which is also manually cust
 ## <a id="customization"></a>Customization of parameters
 The application's custom parameters, like the device key, the aws profile name and the table name, are serialized in the json file located with path *home/.secretwallet/secretwallet.json*, where *home* is the path to the home directory.
 Most of these parameters are set once and for all when configuring the system the [first time](#configuration).
-However this file can also be used to store custom parameters that modify the behavior of the application. In particular the time-out and the lifetime of the session for the memorable password can be changed and persisted in this file. This can be done using the **conf** command with the option *-to* (time-ot) and *-lf* (lifetime) as below:
+However this file can also be used to store custom parameters that modify the behavior of the application. In particular the time-out and the lifetime of the [session for the memorable password](#session) can be changed and persisted in this file. This can be done using the **conf** command with the option *-to* (time-out) and *-lf* (lifetime) as below:
 
         secret_wallet conf -to 30 -lf 120
 
 where the values are in seconds, *i.e.* timeout of 30 seconds and a lifetime of 2 minutes.
- 
-The current version of **secret wallet** does not have a command to reconfigure the default parameters, like the session timeout and lifetime, or the policy for the password strength. This will come in the next releases. In the meantime, two of these parameters can be set manually by adding a couple of entries in the configuration file *home/.secretwallet/secretwallet.json*. For example, assuming that the current file looks like this:
-
-    {"key": "xyxyyxyxyxxyyxyxxyyy123",
-     "profile": "secret-wallet",
-     "table_name": "test"}
-   
-By expressing the timeout and lifetime in *seconds*, one could have 30s timeout and 2mins lifetime by adding these extra fields to the file:
- 
-    {"key": "xyxyyxyxyxxyyxyxxyyy123",
-     "profile": "secret-wallet",
-      "table_name": "test",
-      "session_timeout": 30,
-      "session_lifetime" : 120}
-    
+     
 ## <a id="reconfiguration"></a>Reconfiguration
 This feature is not yet present in the current version. It is an important feature that will be added very soon. It refers to the need of re-encrypting all secrets if either the memorable password, the configuration password or both are changed. All secrets will need to be retrieved using the old passwords and re-encrypted with the new ones.
 
