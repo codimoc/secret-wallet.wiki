@@ -252,11 +252,11 @@ where the values are in seconds, *i.e.* timeout of 30 seconds and a lifetime of 
 ## <a id="reconfiguration"></a>Reconfiguration
 The reconfiguration process allows the re-encryption of all existing secrets when the device password or the memorable password are changed. In this scenario all secrets need to be retrieved, decrypted and re-encrypted with the new key(s). This can be done with the **reconf** command, with optional parameters set to *-d* for a change of device password, and to *-m* for a change of memorable password.
 
-When this action is performed, a backup copy of the table containing the secrets is stored on the cloud. This can be used to restore the state of the table later on, if a rolled-back is required.
+When this action is performed, a backup copy of the table containing the secrets is stored on the cloud. This can be used to restore the state of the table later on, if a roll-back is required.
  
 ## <a id="work"></a>Work in progress
 Coming soon, in the next releases, there will be some feature improvements and fixes, like:
- because of change of passwords,
+
 *   adding new commands to the command line interface, like query capabilities,
 *   adding batch processing of secrets' insertion
 *   required bug fixes.
