@@ -25,7 +25,7 @@ Data can be encrypted on a hard drive, but the disk can fail, the phone can be s
 *  [syntax](#syntax)
 *  [usage](#usage)
 *  [the secret wallet session](#session)
-*  [manual customisation](#customization)
+*  [manual customization](#customization)
 *  [reconfiguration](#reconfiguration)
 *  [work in progress](#work)
 *  [help needed](#help)
@@ -110,7 +110,7 @@ The installation is done with:
 
     pip install secret-wallet-codimoc 
 
-After installing all the dependencies from other python packages,  it produce twos new executable scripts:
+After installing all the dependencies from other python packages,  it produce two new executable scripts:
 *   **secret_wallet** for the command line management of the secret wallet and
 *   **secret_wallet_conf** for the first time configuration as described below
 
@@ -122,12 +122,13 @@ It is divided into two separate steps, each of which can be skipped. Skipping a 
 
 These steps are:
 *   Storing the **AWS credentials**: this results in creating or modifying the *credentials* file in the *.aws*  directory, located in the user home directory. This file is typically divided into separate sections. This allows to persist  different connections to different services on the Amazon cloud. The section relevant to the **secret-wallet** is market with the heading [secret-wallet].
-*   Storing the **secret wallet configuration**: this step persists the information in the *secretwallet.json* file in the *.secretwallet* directory, located in the user home directory. This configuration file is used to store the device encryption key, the name of the AWS connection profile and the table name where the secrets are stored. This file is also used to store customisation parameters as described in [this section](#customisation).  
+*   Storing the **secret wallet configuration**: this step persists the information in the *secretwallet.json* file in the *.secretwallet* directory, located in the user home directory. This configuration file is used to store the device encryption key, the name of the AWS connection profile and the table name where the secrets are stored. This file is also used to store customization parameters as described in [this section](#customization).  
 
 When questions are asked during the configuration, please type the first letter of the answer (e.g. *s* for *skip*) to select that choice. Whenever a default value is suggested, simply hit the *Return* button to confirm that choice.  
 
 ## <a id="passwords"></a>Password strength
-Strong passwords are required by this application, Whenever a new password is needed, two verifications are performed:
+Strong passwords are required by this application.
+Whenever a new password is needed, two verification steps are performed:
 *   verify that the password is strong
 *   verify that the password is correctly typed, by re-entering it a second time.
 
@@ -141,7 +142,7 @@ Only two different passwords are ever required: the configuration password to pr
 
 The first password for the **device encryption key** will be used only when configuring the device, but must be remembered when configuring additional devices. Different configuration keys will result in an **InvalidToken** error when retrieving secrets saved by a different device.
   
-The **memorable password** is used whenever saving or retrieving secrets. This password should always be the same, and can only be changed by performing a full [reconfiguration process](reconfiguration). To prevent retyping this password many times over, a session is opened and run in the background to remember the password for a short period of time. This will be discussed in [this section](#session). 
+The **memorable password** is used whenever saving or retrieving secrets. This password should always be the same, and can only be changed by performing a full [reconfiguration process](reconfiguration). To prevent retyping this password many times over, a session is opened and it runs in the background keeping track of the password for a short period of time. This will be discussed in [this section](#session). 
 
 ## <a id="syntax"></a>Syntax
 The syntax of the **secret_wallet** script is:
@@ -170,7 +171,7 @@ To avoid possible errors, please remember to enclose the textual arguments withi
 
 
 ## <a id="usage"></a>Usage
-As mentioned above, in the early releases the interaction with the secret wallet is limited to the command line interface. A typical user would add secrets, retrieve secrets and look at a list of secrets stored in the remote wallet. 
+As mentioned above, in the early releases of this application, the interaction with the secret wallet is limited to the command line interface. A typical user would add secrets, retrieve secrets and look at a list of secrets stored in the remote wallet. 
 
 Let's consider a realistic example: the energy provider *Smart Energy Ltd* provides both gas and electricity to our customer. It provides a single access through their web portal, to manage both the gas and electricity accounts. It requires a normal access with a login and password, and gives some customer's support through a telephone hot-line. In summary:
 
@@ -234,12 +235,12 @@ At this stage it is interesting to compare with what stored remotely. After logg
 ## <a id="session"></a>The secret-wallet session
 When many secrets  need to be inserted sequentially, it is very tiring to type the memorable password twice for each insertion with the *set* command. For this reason two background processes are started when the first password is entered. 
 
-The first process keeps the memorable password alive for a short period of time, so that reiterated insertions or retrievals within this period don't require the re-insertion of the same password. The default **timeout** is of 60 seconds but can be customised manually as described in the [next section](#customisation). After the timeout period lapses, this process is kept alive but the password is forgotten until the next password request.
+The first process keeps the memorable password alive for a short period of time, so that reiterated insertions or retrievals within this period don't require the re-insertion of the same password. The default **timeout** is of 60 seconds but can be customized manually as described in the [next section](#customization). After the timeout period lapses, this process is kept alive but the password is forgotten until the next password request.
 
-The second process has a **lifetime** of 10 minutes, which is also manually customisable with a different value. This process' task is to kill the first process when the lifetime has expired. At the end, both processes are terminated, only to be restarted at the next password request.
+The second process has a **lifetime** of 10 minutes, which is also manually customizable with a different value. This process' task is to kill the first process when the lifetime has expired. At the end, both processes are terminated, only to be restarted at the next password request.
 
 
-## <a id="customisation"></a>Manual customisation of parameters
+## <a id="customization"></a>Manual customization of parameters
 The current version of **secret wallet** does not have a command to reconfigure the default parameters, like the session timeout and lifetime, or the policy for the password strength. This will come in the next releases. In the meantime, two of these parameters can be set manually by adding a couple of entries in the configuration file *<home>/.secretwallet/secretwallet.json*. For example, assuming that the current file looks like this:
 
     {"key": "xyxyyxyxyxxyyxyxxyyy123",
@@ -259,7 +260,7 @@ This feature is not yet present in the current version. It is an important featu
 
 ## <a id="work"></a>Work in progress
 Coming soon, in the next releases, there will be some feature improvements and fixes, like:
-*   customisation and parameter configuration via command line,
+*   customization and parameter configuration via command line,
 *   reconfiguration process when all secrets need re-encryption because of change of passwords,
 *   adding new commands to the command line interface, like query capabilities,
 *   adding a logging layer,
