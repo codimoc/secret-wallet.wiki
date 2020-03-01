@@ -4,7 +4,7 @@
   + Added the **version** command to return the package's version number
   + Added the **rename** command to rename the domain and access key of a secret
   + Added the **conf** command to perform customization of the session timeout and lifetime
-  + Added the **reconf**command to re-encrypt secrets with either a new device or memorable password
+  + Added the **reconf** command to re-encrypt secrets with either a new device or memorable password
   + Added a logging facility
 
 * Release 0.1.5 (base release) - 12-Feb-2020
