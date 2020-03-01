@@ -242,16 +242,18 @@ The second process has a **lifetime** of 10 minutes, which is also manually cust
 
 ## <a id="customization"></a>Customization of parameters
 The application's custom parameters, like the device key, the aws profile name and the table name, are serialized in the json file located with path *home/.secretwallet/secretwallet.json*, where *home* is the path to the home directory.
-Most of these parameters are set once and for all when configuring the system the [first time](#configuration).
-However this file can also be used to store custom parameters that modify the behavior of the application. In particular the time-out and the lifetime of the [session for the memorable password](#session) can be changed and persisted in this file. This can be done using the **conf** command with the option *-to* (time-out) and *-lf* (lifetime) as below:
+Most of these parameters are set only once when configuring the system for [the first time](#configuration).
+However this file can also be used to store custom parameters that modify the behavior of the application. In particular the timeout and the lifetime of the [session for the memorable password](#session) can be changed and persisted in this file. This can be done using the **conf** command with the option *-to* (timeout) and *-lf* (lifetime) as below:
 
         secret_wallet conf -to 30 -lf 120
 
 where the values are in seconds, *i.e.* timeout of 30 seconds and a lifetime of 2 minutes.
      
 ## <a id="reconfiguration"></a>Reconfiguration
-This feature is not yet present in the current version. It is an important feature that will be added very soon. It refers to the need of re-encrypting all secrets if either the memorable password, the configuration password or both are changed. All secrets will need to be retrieved using the old passwords and re-encrypted with the new ones.
+The reconfiguration process allows the re-encryption of all existing secrets when the device password or the memorable password are changed. In this scenario all secretes need to be retrieved, decrypted and re-encrypted with the new key(s). This can be done with the **reconf** command, with optional parameters set to *-d* for a change of device password, and to *-m* for a change of memorable password.
 
+When this action is performed, a backup copy of the table containing the secrets is stored. This can be used later on to restore the state of the table before the reconfiguration is this needs to be rolled-back.
+ 
 ## <a id="work"></a>Work in progress
 Coming soon, in the next releases, there will be some feature improvements and fixes, like:
 *   customization and parameter configuration via command line,
