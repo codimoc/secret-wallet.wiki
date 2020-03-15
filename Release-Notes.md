@@ -1,6 +1,10 @@
+* Release 0.2.1 - 15-Mar-2020
+  + Alphabetic ordering the **listed** secrets
+  + **querying** or filtering secrets by domain or access patterns
+  
 * Release 0.2.0 - 1-Mar-2020
   + Improved the **delete** command
-  + Improved the display of secrets
+  + Improved the display of secrets+ 
   + Added the **version** command to return the package's version number
   + Added the **rename** command to rename the domain and access key of a secret
   + Added the **conf** command to perform customization of the session timeout and lifetime
