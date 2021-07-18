@@ -1,3 +1,5 @@
+* Release 0.2.2 - 18-Jul-2021
+  + Fix bug: missing configuration directory for first time installation
 * Release 0.2.1 - 15-Mar-2020
   + Alphabetic ordering the **listed** secrets
   + **querying** or filtering secrets by domain or access patterns
