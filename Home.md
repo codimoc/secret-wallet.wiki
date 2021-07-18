@@ -1,4 +1,4 @@
 # Wiki pages
-* [General Instructions](Manual)
+* [General Instructions](https://github.com/codimoc/secret-wallet#readme)
 * [FAQ](FAQ)
 * [Release Notes](Release+Notes)
