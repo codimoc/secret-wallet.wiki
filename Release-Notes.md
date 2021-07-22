@@ -1,3 +1,6 @@
+* Release 0.3.2 - 21-Jul-2021
+  + Logging various enhancements, with secrets information hidden when logging transactions
+  + Port to Windows system, with some functionality disables (password memory in background process)
 * Release 0.2.2 - 18-Jul-2021
   + Fix bug: missing configuration directory for first time installation
 * Release 0.2.1 - 15-Mar-2020
