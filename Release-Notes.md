@@ -1,3 +1,5 @@
+* Release 0.3.3 - 30-Jul-2021
+  + Added disclaimers to README
 * Release 0.3.2 - 21-Jul-2021
   + Logging various enhancements, with secrets information hidden when logging transactions
   + Port to Windows system, with some functionality disables (password memory in background process)
