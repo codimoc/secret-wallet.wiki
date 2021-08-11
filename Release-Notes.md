@@ -4,8 +4,8 @@
 * Release 0.3.3 - 30-Jul-2021
   + Added disclaimers to README
 * Release 0.3.2 - 21-Jul-2021
-  + Logging various enhancements, with secrets information hidden when logging transactions
-  + Port to Windows system, with some functionality disables (password memory in background process)
+  + Various enhancements in the logging component, with secrets information hidden in the log file
+  + Port to Windows system, with some functionality disablds (password memory in background process)
 * Release 0.2.2 - 18-Jul-2021
   + Fix bug: missing configuration directory for first time installation
 * Release 0.2.1 - 15-Mar-2020
@@ -13,8 +13,8 @@
   + **querying** or filtering secrets by domain or access patterns
   
 * Release 0.2.0 - 1-Mar-2020
-  + Improved the **delete** command
-  + Improved the display of secrets+ 
+  + The **delete** command is improved
+  + The display of secrets is improved 
   + Added the **version** command to return the package's version number
   + Added the **rename** command to rename the domain and access key of a secret
   + Added the **conf** command to perform customization of the session timeout and lifetime
