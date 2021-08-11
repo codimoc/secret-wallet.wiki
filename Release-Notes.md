@@ -1,3 +1,6 @@
+* Release 0.4.2 - 12-Aug-2021
+  + Added a bespoke shell for running commands in a sandboxed environment
+  + Some bug-fixes
 * Release 0.3.3 - 30-Jul-2021
   + Added disclaimers to README
 * Release 0.3.2 - 21-Jul-2021
