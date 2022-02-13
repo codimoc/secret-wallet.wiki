@@ -1,4 +1,4 @@
-* Release 0.4.3 - 12-Feb-2022
+* Release 0.4.4 - 12-Feb-2022
   + improvement of the query command, allowing to query a pattern both on domain and access at the same time
   + added command qget (query get), to query based on pattern and get one secret from the returned list
   + bug-fix allowing removing an item in the info-dictionary inside the secret
