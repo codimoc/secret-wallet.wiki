@@ -1,3 +1,10 @@
+* Release 0.5.0 - 30-Oct-2022
+  + added functions dump to generate a full unencrypted dump of the entire wallet
+  + added functions save to generate a backup json file for future use
+  + added functions load to restore a backup json file
+  + improved logging and log-level configuration
+  + made tests less flaky
+  + improve documentation
 * Release 0.4.4 - 12-Feb-2022
   + improvement of the query command, allowing to query a pattern both on domain and access at the same time
   + added command qget (query get), to query based on pattern and get one secret from the returned list
