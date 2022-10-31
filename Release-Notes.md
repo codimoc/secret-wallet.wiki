@@ -1,4 +1,4 @@
-* Release 0.5.0 - 30-Oct-2022
+* Release 0.5.1 - 30-Oct-2022
   + added functions **dump** to generate a full unencrypted dump of the entire wallet
   + added functions **save** to generate a backup json file for future use
   + added functions **load** to restore a backup json file
