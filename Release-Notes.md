@@ -1,3 +1,6 @@
+* Release 0.6.1 - 15-Apr-2023
+  + Refactored storage access to make it generic and extensible to different storage solution, by decoupling the implementation from the interface
+  + improvement to the load and save commands: they now work in encrypted mode by default, no password required; decrypted mode by using the -d option
 * Release 0.5.1 - 30-Oct-2022
   + added functions **dump** to generate a full unencrypted dump of the entire wallet
   + added functions **save** to generate a backup json file for future use
