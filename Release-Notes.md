@@ -1,3 +1,5 @@
+* Release 0.6.2 - 15-Apr-2023
+  + Fix compatibility with Python versions < 3.7
 * Release 0.6.1 - 15-Apr-2023
   + Refactored storage access to make it generic and extensible to different storage solutions, by decoupling the implementation from the interface
   + improvement to the load and save commands: they now work in encrypted mode by default, no password required; decrypted mode by using the -d option
