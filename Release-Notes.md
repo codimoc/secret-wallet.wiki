@@ -1,3 +1,6 @@
+* Release 0.6.3 - 1-Jun-2023
+  + Adding SQLite local storage beyond or in parallel to AWS DynamoDB
+  + Adding parametrized tests (pytest), to check behaviour across different storage solutions
 * Release 0.6.2 - 15-Apr-2023
   + Fix compatibility with Python versions < 3.7
 * Release 0.6.1 - 15-Apr-2023
