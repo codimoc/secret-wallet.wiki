@@ -1,3 +1,7 @@
+* Release 0.7.1 - 22-Dec-2026
+  + management of backups with commands **blist** (list backups), **backup** and **restore**
+  + extended arguments for the **conf** to change the table name (-tn or --tablename)
+  + addressed *docutils* vulnerability 
 * Release 0.6.3 - 1-Jun-2023
   + Adding SQLite local storage beyond or in parallel to AWS DynamoDB
   + Adding parametrized tests (pytest), to check behaviour across different storage solutions
